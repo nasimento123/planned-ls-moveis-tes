@@ -1,0 +1,17 @@
+PLANNED LS MOVEIS - PACOTE PARA GERAR APK
+
+1. Crie um repositório no GitHub chamado planned-ls-moveis.
+2. Extraia este ZIP no computador.
+3. No repositório, use Add file > Upload files.
+4. Envie a pasta lib e a pasta .github (com seus arquivos).
+   A estrutura na raiz do repositório deve ficar:
+     lib/main.dart
+     .github/workflows/build-apk.yml
+5. Faça Commit changes.
+6. No GitHub, abra a aba Actions.
+7. Abra "Gerar APK Android" e aguarde a compilação.
+8. Quando terminar com sucesso, abra a execução e baixe o Artifact
+   chamado planned-ls-moveis-apk. Dentro dele estará app-release.apk.
+
+Observação: a compilação acontece nos servidores do GitHub. O APK só será
+gerado se o código Flutter compilar sem erros.
